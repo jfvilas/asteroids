@@ -4,7 +4,7 @@ A vector asteroid shooter you play inside a [Kwirth](https://kwirthmagnify.dev) 
 like the original arcade, with a high-score table shared by everyone on the cluster. Click the field, press
 Enter, and turn, thrust and fire until the rocks get you.
 
-![A game in play](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/asteroids/docs/screenshots/game.png)
+![A game in play](https://raw.githubusercontent.com/jfvilas/asteroids/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/asteroids`)
@@ -105,15 +105,15 @@ table.
 
 The setup:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/asteroids/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/asteroids/master/docs/screenshots/setup.png)
 
 Full screen, with the channel's own bar:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/asteroids/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/asteroids/master/docs/screenshots/fullscreen.png)
 
 Game over, with a score that makes the table:
 
-![High scores](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/asteroids/docs/screenshots/high-scores.png)
+![High scores](https://raw.githubusercontent.com/jfvilas/asteroids/master/docs/screenshots/high-scores.png)
 
 ## Building
 
