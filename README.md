@@ -7,7 +7,7 @@ Enter, and turn, thrust and fire until the rocks get you.
 ![A game in play](https://raw.githubusercontent.com/jfvilas/asteroids/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/asteroids`)
+- Plugin source: https://github.com/jfvilas/asteroids
 - License: MIT. The game core is an adapted copy of [wuspy/asteroids](https://github.com/wuspy/asteroids),
   MIT — see `NOTICE.md` and `LICENSE.upstream`.
 

@@ -3,7 +3,7 @@
 ## The plugin
 
 Asteroids is open source under the **MIT** license. Its source code is at
-[github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth), in the `plugins/asteroids` folder.
+[github.com/jfvilas/asteroids](https://github.com/jfvilas/asteroids).
 It is a plugin for [Kwirth](https://kwirthmagnify.dev)
 ([source](https://github.com/kwirthmagnify/kwirth)).
 

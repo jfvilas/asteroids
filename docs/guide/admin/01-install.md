@@ -56,5 +56,4 @@ versions always go together: they are the same package.
 
 ## Source code
 
-The source is at [github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth), in the
-`plugins/asteroids` folder.
+The source is at [github.com/jfvilas/asteroids](https://github.com/jfvilas/asteroids).

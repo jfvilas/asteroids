@@ -9,7 +9,7 @@ published on npmjs as `@jfvilas/kwirth-login-asteroids` and listed in the jfvila
 (`https://raw.githubusercontent.com/jfvilas/kwirth/master/manifest.json`): add that URL as a
 marketplace in Kwirth if it is not there yet, and install it from the **login manager**.
 
-Source: https://github.com/jfvilas/kwirth (folder `plugins/asteroids/login`).
+Source: https://github.com/jfvilas/asteroids (folder `login`).
 
 ```
 npm run background   # regenerates background.png
